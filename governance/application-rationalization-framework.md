@@ -21,10 +21,10 @@ quadrantChart
     title Application Portfolio Assessment Matrix (TIME Model)
     x-axis Low Technical Health --> High Technical Health
     y-axis Low Business Value --> High Business Value
-    quadrant-1 “INVEST (Target State)”
-    quadrant-2 “MIGRATE / MODERNIZE (Re-platform)”
-    quadrant-3 “ELIMINATE (Retire & Decommission)”
-    quadrant-4 “TOLERATE (Consolidate Later)”
+    quadrant-1 "INVEST (Target State)"
+    quadrant-2 "MIGRATE / MODERNIZE (Re-platform)"
+    quadrant-3 "ELIMINATE (Retire & Decommission)"
+    quadrant-4 "TOLERATE (Consolidate Later)"
     "Core Digital Channels": [0.85, 0.90]
     "Enterprise API Gateway": [0.80, 0.85]
     "Legacy Loan Origination": [0.30, 0.80]
