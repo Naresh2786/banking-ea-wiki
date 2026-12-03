@@ -5,7 +5,7 @@ Welcome to my **Enterprise Architecture Knowledge Base**. This repository curate
 > **Disclaimer:** All diagrams, metrics, and patterns represent generalized, sanitized industry reference models and contain no proprietary bank data or confidential intellectual property.
 
 👤 **Author:** Naresh Sharma — Enterprise Architect (Kuala Lumpur)  
-🔗 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/nareshsharmas)
+🔗 **LinkedIn:** [(https://www.linkedin.com/in/nareshsharmas)
 
 ---
 
